@@ -1,0 +1,18 @@
+### 查询员工
+GET http://localhost:8080/getEmpById/1
+
+### 新增员工
+POST http://localhost:8080/addEmp
+Content-Type: application/json
+Accept: application/json
+
+{
+  "ename": "Billyz",
+  "status": "在职",
+  "job": "实习生",
+  "mgr": 1,
+  "hiredate": "2025-12-17T00:00:00",
+  "sal": 1,
+  "comm": 1,
+  "deptno": 10
+}
